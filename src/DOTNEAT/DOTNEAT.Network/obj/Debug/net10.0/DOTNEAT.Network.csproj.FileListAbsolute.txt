@@ -1,0 +1,17 @@
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\bin\Debug\net10.0\DOTNEAT.Network.deps.json
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\bin\Debug\net10.0\DOTNEAT.Network.dll
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\bin\Debug\net10.0\DOTNEAT.Network.pdb
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\bin\Debug\net10.0\DOTNEAT.Config.dll
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\bin\Debug\net10.0\DOTNEAT.Core.dll
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\bin\Debug\net10.0\DOTNEAT.Config.pdb
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\bin\Debug\net10.0\DOTNEAT.Core.pdb
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\obj\Debug\net10.0\DOTNEAT.Network.csproj.AssemblyReference.cache
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\obj\Debug\net10.0\DOTNEAT.Network.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\obj\Debug\net10.0\DOTNEAT.Network.AssemblyInfoInputs.cache
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\obj\Debug\net10.0\DOTNEAT.Network.AssemblyInfo.cs
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\obj\Debug\net10.0\DOTNEAT.Network.csproj.CoreCompileInputs.cache
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\obj\Debug\net10.0\DOTNEAT..E9FFFDC0.Up2Date
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\obj\Debug\net10.0\DOTNEAT.Network.dll
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\obj\Debug\net10.0\refint\DOTNEAT.Network.dll
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\obj\Debug\net10.0\DOTNEAT.Network.pdb
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Network\obj\Debug\net10.0\ref\DOTNEAT.Network.dll

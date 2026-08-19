@@ -1,0 +1,56 @@
+{
+  "Fitness": 263,
+  "Inputs": [
+    {
+      "Id": 0,
+      "Bias": 0
+    },
+    {
+      "Id": 1,
+      "Bias": 0
+    }
+  ],
+  "Hidden": [],
+  "Outputs": [
+    {
+      "Id": 3,
+      "Layer": 2,
+      "Bias": 0.042399395542539645
+    },
+    {
+      "Id": 4,
+      "Layer": 2,
+      "Bias": -1.3961567486918587
+    }
+  ],
+  "Connections": [
+    {
+      "From": 1,
+      "To": 3,
+      "Weight": -0.3151936704800708,
+      "Enabled": false,
+      "Innovation": 7
+    },
+    {
+      "From": 1,
+      "To": 4,
+      "Weight": -8.83553228759845,
+      "Enabled": false,
+      "Innovation": 10
+    },
+    {
+      "From": 0,
+      "To": 3,
+      "Weight": 1.8030184619505985,
+      "Enabled": false,
+      "Innovation": 13
+    },
+    {
+      "From": 0,
+      "To": 4,
+      "Weight": -19.888935375371886,
+      "Enabled": true,
+      "Innovation": 14
+    }
+  ]
+}

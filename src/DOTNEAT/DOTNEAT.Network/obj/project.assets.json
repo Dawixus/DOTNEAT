@@ -1,0 +1,124 @@
+{
+  "version": 3,
+  "targets": {
+    "net10.0": {
+      "DOTNEAT.Config/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "DOTNEAT.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/DOTNEAT.Config.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DOTNEAT.Config.dll": {}
+        }
+      },
+      "DOTNEAT.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/DOTNEAT.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DOTNEAT.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DOTNEAT.Config/1.0.0": {
+      "type": "project",
+      "path": "../DOTNEAT.Config/DOTNEAT.Config.csproj",
+      "msbuildProject": "../DOTNEAT.Config/DOTNEAT.Config.csproj"
+    },
+    "DOTNEAT.Core/1.0.0": {
+      "type": "project",
+      "path": "../DOTNEAT.Core/DOTNEAT.Core.csproj",
+      "msbuildProject": "../DOTNEAT.Core/DOTNEAT.Core.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net10.0": [
+      "DOTNEAT.Config >= 1.0.0",
+      "DOTNEAT.Core >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\dawix\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\dawix\\Git\\project_Csharp\\src\\DOTNEAT\\DOTNEAT.Network\\DOTNEAT.Network.csproj",
+      "projectName": "DOTNEAT.Network",
+      "projectPath": "C:\\Users\\dawix\\Git\\project_Csharp\\src\\DOTNEAT\\DOTNEAT.Network\\DOTNEAT.Network.csproj",
+      "packagesPath": "C:\\Users\\dawix\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\dawix\\Git\\project_Csharp\\src\\DOTNEAT\\DOTNEAT.Network\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\dawix\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net10.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net10.0": {
+          "targetAlias": "net10.0",
+          "projectReferences": {
+            "C:\\Users\\dawix\\Git\\project_Csharp\\src\\DOTNEAT\\DOTNEAT.Config\\DOTNEAT.Config.csproj": {
+              "projectPath": "C:\\Users\\dawix\\Git\\project_Csharp\\src\\DOTNEAT\\DOTNEAT.Config\\DOTNEAT.Config.csproj"
+            },
+            "C:\\Users\\dawix\\Git\\project_Csharp\\src\\DOTNEAT\\DOTNEAT.Core\\DOTNEAT.Core.csproj": {
+              "projectPath": "C:\\Users\\dawix\\Git\\project_Csharp\\src\\DOTNEAT\\DOTNEAT.Core\\DOTNEAT.Core.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "all"
+      },
+      "SdkAnalysisLevel": "10.0.200"
+    },
+    "frameworks": {
+      "net10.0": {
+        "targetAlias": "net10.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Users\\dawix\\.dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

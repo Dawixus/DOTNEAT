@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "DOTNEAT.Network/1.0.0": {
+        "dependencies": {
+          "DOTNEAT.Config": "1.0.0",
+          "DOTNEAT.Core": "1.0.0"
+        },
+        "runtime": {
+          "DOTNEAT.Network.dll": {}
+        }
+      },
+      "DOTNEAT.Config/1.0.0": {
+        "dependencies": {
+          "DOTNEAT.Core": "1.0.0"
+        },
+        "runtime": {
+          "DOTNEAT.Config.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DOTNEAT.Core/1.0.0": {
+        "runtime": {
+          "DOTNEAT.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DOTNEAT.Network/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DOTNEAT.Config/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DOTNEAT.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

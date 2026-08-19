@@ -1,0 +1,11 @@
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Core\bin\Debug\net10.0\DOTNEAT.Core.deps.json
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Core\bin\Debug\net10.0\DOTNEAT.Core.dll
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Core\bin\Debug\net10.0\DOTNEAT.Core.pdb
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Core\obj\Debug\net10.0\DOTNEAT.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Core\obj\Debug\net10.0\DOTNEAT.Core.AssemblyInfoInputs.cache
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Core\obj\Debug\net10.0\DOTNEAT.Core.AssemblyInfo.cs
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Core\obj\Debug\net10.0\DOTNEAT.Core.csproj.CoreCompileInputs.cache
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Core\obj\Debug\net10.0\DOTNEAT.Core.dll
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Core\obj\Debug\net10.0\refint\DOTNEAT.Core.dll
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Core\obj\Debug\net10.0\DOTNEAT.Core.pdb
+C:\Users\dawix\Git\project_Csharp\src\DOTNEAT\DOTNEAT.Core\obj\Debug\net10.0\ref\DOTNEAT.Core.dll
